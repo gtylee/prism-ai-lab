@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prism-research-lab"
+version = "0.1.0"
+description = "Reproducible behavioural and mechanistic experiments on language models"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+hf = ["torch>=2.2", "transformers>=4.46"]
+notebook = ["jupyterlab", "matplotlib"]
+
+[project.scripts]
+prism-lab = "prism.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

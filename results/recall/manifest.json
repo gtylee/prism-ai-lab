@@ -1,0 +1,30 @@
+{
+  "experiment": "001-associative-recall",
+  "version": "0.1.0",
+  "model": "learned single-head associative recall (not an LLM)",
+  "seed": 42,
+  "seeds": 3,
+  "n_eval_per_cell": 512,
+  "train_slots": 8,
+  "train_batch": 128,
+  "lr": 0.8,
+  "checkpoints": [
+    0,
+    10,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "test_slots": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "csv_sha256": "620e510bceaef9ef1c3e548566afc0406a49fd0a9a219bf816c4bde793a778bb"
+}
